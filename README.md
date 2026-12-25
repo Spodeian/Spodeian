@@ -8,4 +8,4 @@
 - **[efficient-leptos-template](https://github.com/Spodeian/efficient-leptos-template)**, & **[efficient-egui-template](https://github.com/Spodeian/efficient-egui-template)** — Serverless WASM/PWA & native desktop Rust starters.
 
 ### Licensing
-Active Spodeian repositories are licensed under **PolyForm Noncommercial 1.0.0** (PolyForm-Noncommercial-1.0.0) unless noted otherwise.
+`spodeian-core`, `efficient-leptos-template` and `efficient-egui-template` are licensed **MIT OR Apache-2.0**. Revisited-IPIP-NEO is licensed under **PolyForm Noncommercial 1.0.0**. For anything else, see the repository's own licence files. Earlier releases keep the licence they were published under.
